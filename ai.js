@@ -3,7 +3,7 @@ import { supabase } from "./supabase"
 export async function getRecipeFromChefClaude(
   ingredientsArr,
   servings = 2,
-  preferences = { maxTime: "", diet: "", avoid: "" },
+  preferences = { maxTime: "", diet: "", avoid: "", cuisine: "" },
 ) {
   const { data } = await supabase.auth.getSession()
   const token = data.session?.access_token
